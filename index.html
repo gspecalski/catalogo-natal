@@ -24,7 +24,9 @@ const categories=['Todos','Artes originais','Prints','Adesivos','Imã de geladei
 // Para adicionar produtos depois, inclua um objeto nesta lista. promoGroup: 'botton-P', 'botton-M', 'botton-G' ou 'adesivo'.
 const products=[
 {id:'botton-fadas',name:'Botton Casinha das Fadas',category:'Bottons',price:8,size:'M • 4,5 cm',description:'Acabamento holográfico',image:'assets/botton-casinha-das-fadas.webp',promoGroup:'botton-M'},
-{id:'ima-lobo',name:'Ímã Atenta e Forte',category:'Imã de geladeira',price:12,description:'Ilustração autoral',image:'assets/ima-atenta-e-forte.webp'}
+{id:'ima-lobo',name:'Ímã Atenta e Forte',category:'Imã de geladeira',price:12,description:'Ilustração autoral',image:'assets/ima-atenta-e-forte.webp'},
+{id:'caderninho-magico',name:'Caderninho Mágico',category:'Papelaria',price:28,size:'A6 • 10 × 15 cm',description:'40 páginas em papel pólen. Feito artesanalmente, costurado à mão.',image:'assets/caderninho-magico-3.webp',gallery:['assets/caderninho-magico-1.webp','assets/caderninho-magico-2.webp','assets/caderninho-magico-3.webp']},
+{id:'limao',name:'Limão',category:'Artes originais',price:90,size:'10 × 15 cm',description:'Arte original em giz pastel oleoso, emoldurada.',image:'assets/limao-1.webp',gallery:['assets/limao-1.webp','assets/limao-2.webp']}
 ];
 const promo={ 'botton-P':{unit:7,prices:{1:7,2:12,3:16},label:'Bottons P'},'botton-M':{unit:8,prices:{1:8,2:14,3:20},label:'Bottons M'},'botton-G':{unit:12,prices:{1:12,2:20,3:28},label:'Bottons G'},'adesivo':{unit:4,prices:{1:4,2:7,3:9},label:'Adesivos'}};
 let active='Todos';let cart={};const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
