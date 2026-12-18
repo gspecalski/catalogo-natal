@@ -1,0 +1,22 @@
+CATÁLOGO AUTORAL — PRIMEIRA VERSÃO
+
+Arquivos:
+- index.html: site completo (HTML, CSS e JavaScript).
+- assets/: fotos dos dois produtos enviados.
+
+COMO TESTAR:
+1. Extraia o arquivo ZIP.
+2. Abra index.html em um navegador (Chrome, Safari etc.).
+3. Adicione produtos ao carrinho e teste a finalização pelo WhatsApp.
+
+COMO PUBLICAR GRÁTIS:
+Você pode publicar esta pasta usando GitHub Pages. Crie um repositório público no GitHub, envie index.html e a pasta assets, depois ative Settings > Pages > Deploy from a branch > main / root. O GitHub fornecerá o endereço público.
+
+COMO ADICIONAR PRODUTOS:
+Abra index.html em um editor de texto e localize a lista const products = [...]. Duplique um objeto de produto, altere id, name, category, price, description e image. Coloque a foto nova dentro de assets e use, por exemplo, image:'assets/nome-da-foto.jpg'.
+
+Categorias aceitas: Artes originais, Prints, Adesivos, Imã de geladeira, Bottons, Papelaria, Utilitários.
+
+Para bottons promocionais, use promoGroup:'botton-P', 'botton-M' ou 'botton-G'. Para adesivos, use promoGroup:'adesivo'. Os preços promocionais já estão programados no arquivo.
+
+Observação: esta versão é um catálogo estático. Os pedidos são enviados ao WhatsApp com a mensagem preenchida; não há pagamento ou estoque integrado.
